@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An original fictional clinic operations portfolio demo.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>ClinicDesk | Operations Demo</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to workspace</a>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="ClinicDesk home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h5l3-7 3.3 14 2.1-7H21"/></svg><span>ClinicDesk<small>OPERATIONS DEMO</small></span></a>
+    <p class="overline">Workspace</p>
+    <nav aria-label="Workspace views">
+      <button type="button" data-view="appointments" aria-pressed="true"><span aria-hidden="true">01</span> Appointments</button>
+      <button type="button" data-view="records" aria-pressed="false"><span aria-hidden="true">02</span> Records</button>
+      <button type="button" data-view="billing" aria-pressed="false"><span aria-hidden="true">03</span> Billing</button>
+    </nav>
+    <div class="sandbox"><span class="sandbox-dot"></span><div><strong>Portfolio sandbox</strong><p>Fictional records only. No accounts, payments or integrations.</p></div></div>
+  </aside>
+  <main id="workspace" tabindex="-1">
+    <div class="topline"><span>Workspace <b>/</b> <strong id="crumb">Appointments</strong></span><span class="pill">STATIC DEMO</span></div>
+    <header class="intro"><div><p class="eyebrow">CLINIC OPERATIONS</p><h1 id="heading">Appointments</h1><p id="subheading"></p></div><button type="button" class="reset" id="reset">Reset demo</button></header>
+    <section class="stats" aria-label="Workspace summary" id="stats"></section>
+    <section class="list" aria-labelledby="section-heading">
+      <div class="list-top"><div><h2 id="section-heading"></h2><p id="section-caption"></p></div><div class="filters"><label><span>Search</span><input id="search" type="search" placeholder="Record or reference ID"></label><label><span>Status</span><select id="status"></select></label></div></div>
+      <div class="table-wrap" id="table-wrap" tabindex="0" aria-label="Scrollable results"><table id="table"></table></div>
+      <div class="footer"><span id="count"></span><span>Changes are simulated in this session only.</span></div>
+    </section>
+    <footer class="fineprint">Original portfolio recreation • Not a clinical or financial system • Never enter real patient information</footer>
+  </main>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <div class="dialog-top"><div><p class="eyebrow">FICTIONAL DATA</p><h2 id="dialog-title"></h2></div><button type="button" id="close" class="reset" aria-label="Close record">Close</button></div>
+  <div id="dialog-body"></div>
+</dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
